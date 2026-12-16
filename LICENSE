@@ -1,0 +1,44 @@
+# License
+
+This repository uses a split license for source code and game assets.
+
+---
+
+## 1. Source Code — MIT License
+
+Applies to all source code, shaders, scene files, tests, and tooling scripts
+(`scripts/`, `shaders/`, `scenes/`, `tests/`, `tools/`, `project.godot`, `export_presets.cfg`).
+
+Copyright (c) 2026 Kk L
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## 2. Game Assets & Narrative Content — All Rights Reserved
+
+Applies to all 3D models, textures, audio files, UI artwork, and written story
+content (`assets/`, `docs/`, `icon.svg`, and narrative text under `scripts/story/`).
+
+Copyright (c) 2026 Kk L. All rights reserved.
+
+You may view, clone, and run these assets as part of building or playing this
+project for personal, non-commercial, or educational purposes. You may not
+extract, redistribute, repackage, or use these assets independently or
+commercially without prior written permission from the copyright holder.

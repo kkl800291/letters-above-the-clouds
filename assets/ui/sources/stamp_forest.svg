@@ -1,0 +1,280 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 136" width="112" height="136" fill="none">
+  <defs>
+    <!-- Cream stamp paper subtle tone -->
+    <linearGradient id="paperBg" x1="12" y1="4" x2="100" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDF8EB"/>
+      <stop offset="55%" stop-color="#F8EED8"/>
+      <stop offset="100%" stop-color="#EFE2C6"/>
+    </linearGradient>
+
+    <!-- Sunlit emerald-mint sky -->
+    <linearGradient id="skyGrad" x1="56" y1="13" x2="56" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#227579"/>
+      <stop offset="40%" stop-color="#48A39B"/>
+      <stop offset="76%" stop-color="#8DD2B8"/>
+      <stop offset="100%" stop-color="#DDF2D8"/>
+    </linearGradient>
+
+    <!-- Soft warm sunlit cloud glow -->
+    <linearGradient id="cloudGlow" x1="56" y1="36" x2="56" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCF7E8"/>
+      <stop offset="75%" stop-color="#E6F4E7"/>
+      <stop offset="100%" stop-color="#9BD3BC"/>
+    </linearGradient>
+
+    <!-- Distant emerald ridge -->
+    <linearGradient id="farForest" x1="13" y1="62" x2="99" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2E7C6B"/>
+      <stop offset="55%" stop-color="#1E655B"/>
+      <stop offset="100%" stop-color="#17514E"/>
+    </linearGradient>
+
+    <!-- Sunlit mossy glade terrace -->
+    <linearGradient id="mossGlade" x1="14" y1="74" x2="98" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#87C75D"/>
+      <stop offset="52%" stop-color="#58A452"/>
+      <stop offset="100%" stop-color="#2E7A51"/>
+    </linearGradient>
+
+    <!-- Deep foreground jade slope -->
+    <linearGradient id="fgEmerald" x1="12" y1="88" x2="98" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A584F"/>
+      <stop offset="55%" stop-color="#256E5C"/>
+      <stop offset="100%" stop-color="#358663"/>
+    </linearGradient>
+
+    <!-- Stepped turquoise forest brook -->
+    <linearGradient id="brookGrad" x1="46" y1="76" x2="36" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7EE4D6"/>
+      <stop offset="48%" stop-color="#33B4B8"/>
+      <stop offset="100%" stop-color="#1B7E91"/>
+    </linearGradient>
+
+    <!-- Ancient canopy gradient -->
+    <linearGradient id="canopyLit" x1="48" y1="22" x2="72" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BCE068"/>
+      <stop offset="48%" stop-color="#57AD57"/>
+      <stop offset="100%" stop-color="#236E57"/>
+    </linearGradient>
+
+    <!-- Warm cedar roof of ranger treehouse -->
+    <linearGradient id="hutRoof" x1="56" y1="54" x2="74" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D78044"/>
+      <stop offset="60%" stop-color="#B76030"/>
+      <stop offset="100%" stop-color="#8A4221"/>
+    </linearGradient>
+
+    <!-- Print artwork clipping window -->
+    <clipPath id="artClip">
+      <rect x="13" y="13" width="86" height="94" rx="1.2"/>
+    </clipPath>
+
+    <!-- Fine horizontal woodblock overprint grain -->
+    <pattern id="printLines" width="8" height="3.2" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="1.6" x2="8" y2="1.6" stroke="#154D4A" stroke-width="0.45" opacity="0.13"/>
+    </pattern>
+  </defs>
+
+  <!-- 1. Perforated cream stamp paper silhouette (transparent outside) -->
+  <path
+    d="M 4 4
+       L 5.8 4 A 2.2 2.2 0 0 0 10.2 4
+       L 13.8 4 A 2.2 2.2 0 0 0 18.2 4
+       L 21.8 4 A 2.2 2.2 0 0 0 26.2 4
+       L 29.8 4 A 2.2 2.2 0 0 0 34.2 4
+       L 37.8 4 A 2.2 2.2 0 0 0 42.2 4
+       L 45.8 4 A 2.2 2.2 0 0 0 50.2 4
+       L 53.8 4 A 2.2 2.2 0 0 0 58.2 4
+       L 61.8 4 A 2.2 2.2 0 0 0 66.2 4
+       L 69.8 4 A 2.2 2.2 0 0 0 74.2 4
+       L 77.8 4 A 2.2 2.2 0 0 0 82.2 4
+       L 85.8 4 A 2.2 2.2 0 0 0 90.2 4
+       L 93.8 4 A 2.2 2.2 0 0 0 98.2 4
+       L 101.8 4 A 2.2 2.2 0 0 0 106.2 4
+       L 108 4
+       L 108 5.8 A 2.2 2.2 0 0 0 108 10.2
+       L 108 13.8 A 2.2 2.2 0 0 0 108 18.2
+       L 108 21.8 A 2.2 2.2 0 0 0 108 26.2
+       L 108 29.8 A 2.2 2.2 0 0 0 108 34.2
+       L 108 37.8 A 2.2 2.2 0 0 0 108 42.2
+       L 108 45.8 A 2.2 2.2 0 0 0 108 50.2
+       L 108 53.8 A 2.2 2.2 0 0 0 108 58.2
+       L 108 61.8 A 2.2 2.2 0 0 0 108 66.2
+       L 108 69.8 A 2.2 2.2 0 0 0 108 74.2
+       L 108 77.8 A 2.2 2.2 0 0 0 108 82.2
+       L 108 85.8 A 2.2 2.2 0 0 0 108 90.2
+       L 108 93.8 A 2.2 2.2 0 0 0 108 98.2
+       L 108 101.8 A 2.2 2.2 0 0 0 108 106.2
+       L 108 109.8 A 2.2 2.2 0 0 0 108 114.2
+       L 108 117.8 A 2.2 2.2 0 0 0 108 122.2
+       L 108 125.8 A 2.2 2.2 0 0 0 108 130.2
+       L 108 132
+       L 106.2 132 A 2.2 2.2 0 0 0 101.8 132
+       L 98.2 132 A 2.2 2.2 0 0 0 93.8 132
+       L 90.2 132 A 2.2 2.2 0 0 0 85.8 132
+       L 82.2 132 A 2.2 2.2 0 0 0 77.8 132
+       L 74.2 132 A 2.2 2.2 0 0 0 69.8 132
+       L 66.2 132 A 2.2 2.2 0 0 0 61.8 132
+       L 58.2 132 A 2.2 2.2 0 0 0 53.8 132
+       L 50.2 132 A 2.2 2.2 0 0 0 45.8 132
+       L 42.2 132 A 2.2 2.2 0 0 0 37.8 132
+       L 34.2 132 A 2.2 2.2 0 0 0 29.8 132
+       L 26.2 132 A 2.2 2.2 0 0 0 21.8 132
+       L 18.2 132 A 2.2 2.2 0 0 0 13.8 132
+       L 10.2 132 A 2.2 2.2 0 0 0 5.8 132
+       L 4 132
+       L 4 130.2 A 2.2 2.2 0 0 0 4 125.8
+       L 4 122.2 A 2.2 2.2 0 0 0 4 117.8
+       L 4 114.2 A 2.2 2.2 0 0 0 4 109.8
+       L 4 106.2 A 2.2 2.2 0 0 0 4 101.8
+       L 4 98.2 A 2.2 2.2 0 0 0 4 93.8
+       L 4 90.2 A 2.2 2.2 0 0 0 4 85.8
+       L 4 82.2 A 2.2 2.2 0 0 0 4 77.8
+       L 4 74.2 A 2.2 2.2 0 0 0 4 69.8
+       L 4 66.2 A 2.2 2.2 0 0 0 4 61.8
+       L 4 58.2 A 2.2 2.2 0 0 0 4 53.8
+       L 4 50.2 A 2.2 2.2 0 0 0 4 45.8
+       L 4 42.2 A 2.2 2.2 0 0 0 4 37.8
+       L 4 34.2 A 2.2 2.2 0 0 0 4 29.8
+       L 4 26.2 A 2.2 2.2 0 0 0 4 21.8
+       L 4 18.2 A 2.2 2.2 0 0 0 4 13.8
+       L 4 10.2 A 2.2 2.2 0 0 0 4 5.8
+       Z"
+    fill="url(#paperBg)"
+    stroke="#D4C3A3"
+    stroke-width="0.75"
+    stroke-linejoin="round"/>
+
+  <!-- Subtle outer registration frame -->
+  <rect x="10.2" y="10.2" width="91.6" height="115.6" rx="1.6" stroke="#256E5D" stroke-width="0.55" opacity="0.44"/>
+
+  <!-- 2. Main Japanese woodblock travel print scene -->
+  <g clip-path="url(#artClip)">
+    <!-- Jade-teal forest sky -->
+    <rect x="13" y="13" width="86" height="94" fill="url(#skyGrad)"/>
+    <rect x="13" y="13" width="86" height="40" fill="url(#printLines)"/>
+
+    <!-- Soft diagonal sunlit rays filtering down from upper left -->
+    <polygon points="15,13 33,13 55,86 35,86" fill="#FCF6DC" opacity="0.16"/>
+    <polygon points="39,13 50,13 72,82 60,82" fill="#FCF6DC" opacity="0.12"/>
+
+    <!-- Billowing valley cloud layer behind canopy -->
+    <path d="M 11 58 C 18 51, 28 50, 35 55 C 43 48, 54 49, 61 55 C 69 49, 80 48, 88 54 C 93 52, 97 53, 101 56 L 101 80 L 11 80 Z"
+          fill="url(#cloudGlow)" opacity="0.88"/>
+
+    <!-- Distant emerald forest tree-line silhouettes -->
+    <path d="M 11 72 C 18 65, 25 65, 31 70 C 37 63, 46 64, 52 70 C 60 63, 70 63, 78 69 C 85 64, 93 64, 101 70 L 101 108 L 11 108 Z"
+          fill="url(#farForest)"/>
+
+    <!-- Midground sunlit mossy terrace -->
+    <path d="M 11 79 C 24 75, 39 76, 54 78 C 69 80, 84 74, 101 77 L 101 108 L 11 108 Z"
+          fill="url(#mossGlade)"/>
+    <path d="M 50 78.5 C 66 76.8, 82 75.5, 101 78.2 L 101 83.2 C 83 81.2, 66 82.0, 50 83.5 Z"
+          fill="#C2E67B" opacity="0.55"/>
+
+    <!-- Giant Mother Ancient Tree trunk + sweeping roots -->
+    <path d="M 55.5 84.5 C 57.5 76, 58.2 66, 58.0 54 L 66.2 54 C 66.0 66, 66.8 76, 69.8 84.8 C 64.8 86.2, 59.8 86.2, 55.5 84.5 Z"
+          fill="#6B4A38" stroke="#422B21" stroke-width="0.5" stroke-linejoin="round"/>
+    <!-- Trunk bark highlight & warm hollow -->
+    <path d="M 59.2 58 L 58.4 81.5" stroke="#9B7358" stroke-width="1.2" stroke-linecap="round" opacity="0.65"/>
+    <path d="M 64.2 60 L 65.0 82.0" stroke="#462E23" stroke-width="0.9" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Layered billowing emerald canopy (dark underside + bright sunlit crowns) -->
+    <g>
+      <!-- Deep cool shade foliage backing -->
+      <path d="M 27 52 C 25 41, 35 33, 46 35 C 50 25, 65 23, 74 31 C 84 29, 94 37, 92 48 C 96 54, 91 63, 81 63 C 75 67, 62 66, 56 62 C 47 66, 35 63, 32 57 C 28 56, 26 54, 27 52 Z"
+            fill="#1D5F53"/>
+      <!-- Mid sunlit emerald crown lobes -->
+      <path d="M 31 50 C 30 41, 39 34, 49 36 C 53 26, 67 25, 75 33 C 83 32, 90 39, 88 47 C 90 53, 84 59, 76 58 C 70 61, 59 60, 54 56 C 46 59, 36 56, 31 50 Z"
+            fill="url(#canopyLit)"/>
+      <!-- Crisp yellow-green sunlit upper crown rims -->
+      <path d="M 52 33 C 56 27, 67 26, 73 32 C 67 30, 58 30, 52 33 Z" fill="#E3F28C" opacity="0.88"/>
+      <path d="M 34 45 C 36 38, 44 35, 51 37 C 44 38, 38 41, 34 45 Z" fill="#D5EC7D" opacity="0.82"/>
+      <path d="M 74 36 C 80 34, 86 38, 87 43 C 83 40, 78 38, 74 36 Z" fill="#C9E774" opacity="0.72"/>
+      <!-- Secondary left forest tree crown -->
+      <circle cx="22" cy="61" r="10.5" fill="#236F5A"/>
+      <path d="M 14 58 C 16 52, 24 51, 29 56 C 24 55, 18 56, 14 58 Z" fill="#9ED866" opacity="0.78"/>
+    </g>
+
+    <!-- Ranger's cozy timber treehouse nestled against the trunk -->
+    <g>
+      <!-- Deck & diagonal timber braces -->
+      <line x1="59.0" y1="73.5" x2="54.2" y2="66.2" stroke="#5D3C2B" stroke-width="1.15" stroke-linecap="round"/>
+      <line x1="66.2" y1="73.5" x2="71.2" y2="66.2" stroke="#5D3C2B" stroke-width="1.15" stroke-linecap="round"/>
+      <rect x="50.5" y="64.8" width="24.2" height="2.4" rx="0.5" fill="#9C6B49" stroke="#513423" stroke-width="0.4"/>
+      <!-- Hut cabin walls -->
+      <rect x="53.6" y="56.8" width="16.4" height="8.2" fill="#F8EFD8" stroke="#5A4030" stroke-width="0.45"/>
+      <!-- Warm sunlit doorway & tiny window -->
+      <rect x="56.2" y="59.4" width="3.8" height="5.5" rx="0.4" fill="#376F66"/>
+      <rect x="63.0" y="59.0" width="4.2" height="3.6" rx="0.4" fill="#F7CE68" stroke="#6B472E" stroke-width="0.4"/>
+      <!-- Gabled warm cedar roof -->
+      <path d="M 50.8 57.6 L 61.8 50.4 L 72.8 57.6 Z" fill="url(#hutRoof)" stroke="#5E2D18" stroke-width="0.5" stroke-linejoin="round"/>
+      <line x1="61.6" y1="51.2" x2="52.6" y2="57.0" stroke="#F4B67B" stroke-width="0.55" opacity="0.75"/>
+      <!-- Hanging green-glass lantern under eaves -->
+      <line x1="70.8" y1="57.6" x2="70.8" y2="60.4" stroke="#473022" stroke-width="0.45"/>
+      <circle cx="70.8" cy="61.2" r="1.25" fill="#B6F4C8" stroke="#2D6E59" stroke-width="0.4"/>
+    </g>
+
+    <!-- Stepped turquoise forest brook winding from upper spring to foreground -->
+    <path d="M 38 76 C 43 79, 44 82, 39 85 C 33 88, 34 92, 41 96 C 46 99, 44 103, 39 107 L 26 107 C 31 102, 32 98, 27 94 C 22 90, 25 85, 31 82 C 35 80, 35 78, 32 76 Z"
+          fill="url(#brookGrad)"/>
+    <!-- Crisp white cascade foam steps -->
+    <path d="M 31 82.4 Q 35.5 81.4 40.5 82.6" stroke="#F3FEFC" stroke-width="1.2" stroke-linecap="round" opacity="0.88"/>
+    <path d="M 27.5 92.2 Q 33.5 90.8 39.2 92.5" stroke="#F3FEFC" stroke-width="1.35" stroke-linecap="round" opacity="0.9"/>
+    <path d="M 31.5 101.6 Q 36.5 100.4 41.8 101.8" stroke="#E5FBF8" stroke-width="1.1" stroke-linecap="round" opacity="0.8"/>
+
+    <!-- Foreground deep emerald fern bank -->
+    <path d="M 11 91 C 21 92, 26 95, 29 100 L 29 108 L 11 108 Z" fill="url(#fgEmerald)"/>
+    <path d="M 42 108 C 46 99, 55 92, 70 90 C 83 88.5, 92 90, 101 92 L 101 108 Z" fill="url(#fgEmerald)"/>
+
+    <!-- Mossy stone steps leading up toward the treehouse -->
+    <g fill="#E6DFCB" stroke="#245C4F" stroke-width="0.4">
+      <ellipse cx="62.2" cy="87.2" rx="4.4" ry="1.35"/>
+      <ellipse cx="59.4" cy="91.2" rx="5.0" ry="1.5"/>
+      <ellipse cx="56.2" cy="95.6" rx="5.6" ry="1.65"/>
+      <ellipse cx="52.6" cy="100.6" rx="6.2" ry="1.85"/>
+    </g>
+    <!-- Soft moss accents along stone steps -->
+    <g stroke="#7EC464" stroke-width="0.7" stroke-linecap="round" opacity="0.78">
+      <path d="M 58.8 87.2 Q 61.8 86.2 65.2 87.0"/>
+      <path d="M 55.2 91.2 Q 59.0 90.0 63.0 91.0"/>
+      <path d="M 51.8 95.6 Q 56.0 94.4 60.5 95.4"/>
+    </g>
+
+    <!-- Delicate foreground fern fronds & woodland wildflowers -->
+    <g stroke="#7FD06E" stroke-width="0.65" stroke-linecap="round" opacity="0.78">
+      <path d="M 76 104 Q 80 98 86 96"/>
+      <path d="M 80 105 Q 85 100 92 99"/>
+      <path d="M 16 102 Q 20 97 24 96"/>
+    </g>
+    <circle cx="72" cy="96.5" r="0.9" fill="#FFF7DF"/>
+    <circle cx="84.5" cy="94.5" r="0.85" fill="#F8D86C"/>
+    <circle cx="21" cy="98.8" r="0.85" fill="#FFF7DF"/>
+    <circle cx="88.8" cy="97.8" r="0.8" fill="#A9E5FF"/>
+
+    <!-- 3. Top-right stamp denomination "8" -->
+    <g>
+      <text x="93.5" y="27.2" text-anchor="end"
+            font-family="'Georgia', 'Times New Roman', 'Songti SC', serif"
+            font-size="16" font-weight="700" fill="#FAF3E2" letter-spacing="0.2">8</text>
+      <line x1="84.5" y1="32.4" x2="94.0" y2="32.4" stroke="#FAF3E2" stroke-width="0.7" opacity="0.85"/>
+    </g>
+
+    <!-- Crisp inner hairline ink border -->
+    <rect x="13.35" y="13.35" width="85.3" height="93.3" rx="0.9" stroke="#18524A" stroke-width="0.7" opacity="0.78"/>
+  </g>
+
+  <!-- 4. Stamp footer caption: "翡 翠" -->
+  <g>
+    <line x1="15.5" y1="116.5" x2="34.5" y2="116.5" stroke="#236E5C" stroke-width="0.65" opacity="0.7"/>
+    <circle cx="37.2" cy="116.5" r="0.9" fill="#C9733B"/>
+    <text x="48.5" y="120.4" text-anchor="middle"
+          font-family="'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Hiragino Mincho ProN', serif"
+          font-size="11.2" font-weight="700" fill="#185249">翡</text>
+    <text x="63.5" y="120.4" text-anchor="middle"
+          font-family="'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Hiragino Mincho ProN', serif"
+          font-size="11.2" font-weight="700" fill="#185249">翠</text>
+    <circle cx="74.8" cy="116.5" r="0.9" fill="#C9733B"/>
+    <line x1="77.5" y1="116.5" x2="96.5" y2="116.5" stroke="#236E5C" stroke-width="0.65" opacity="0.7"/>
+  </g>
+</svg>

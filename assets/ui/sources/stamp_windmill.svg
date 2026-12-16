@@ -1,0 +1,314 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 112 136" width="112" height="136" fill="none">
+  <defs>
+    <!-- Cream stamp paper subtle tone -->
+    <linearGradient id="paperBg" x1="12" y1="4" x2="100" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDF8EB"/>
+      <stop offset="55%" stop-color="#F8EED8"/>
+      <stop offset="100%" stop-color="#EFE2C6"/>
+    </linearGradient>
+
+    <!-- Sea-blue to turquoise coastal sky -->
+    <linearGradient id="skyGrad" x1="56" y1="13" x2="56" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E6892"/>
+      <stop offset="38%" stop-color="#358DB2"/>
+      <stop offset="72%" stop-color="#69B7C7"/>
+      <stop offset="100%" stop-color="#B9E2DF"/>
+    </linearGradient>
+
+    <!-- Warm cloud shadow gradient -->
+    <linearGradient id="cloudShade" x1="56" y1="36" x2="56" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF4E4"/>
+      <stop offset="70%" stop-color="#E7F0EE"/>
+      <stop offset="100%" stop-color="#7BB9C8"/>
+    </linearGradient>
+
+    <!-- Turquoise-teal distant hill -->
+    <linearGradient id="tealHill" x1="13" y1="68" x2="99" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4AA79C"/>
+      <stop offset="55%" stop-color="#2E868C"/>
+      <stop offset="100%" stop-color="#1F6978"/>
+    </linearGradient>
+
+    <!-- Warm golden wheat field -->
+    <linearGradient id="wheatGrad" x1="20" y1="74" x2="98" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5D376"/>
+      <stop offset="52%" stop-color="#E5AE44"/>
+      <stop offset="100%" stop-color="#C9872C"/>
+    </linearGradient>
+
+    <!-- Foreground deep teal-blue slope -->
+    <linearGradient id="fgSlope" x1="13" y1="92" x2="88" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1F6D7F"/>
+      <stop offset="60%" stop-color="#2A848F"/>
+      <stop offset="100%" stop-color="#3F9A96"/>
+    </linearGradient>
+
+    <!-- Whitewashed tower body -->
+    <linearGradient id="towerWall" x1="43" y1="64" x2="62" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDF8EA"/>
+      <stop offset="58%" stop-color="#F2E9D5"/>
+      <stop offset="62%" stop-color="#D4DEE1"/>
+      <stop offset="100%" stop-color="#B8C9D2"/>
+    </linearGradient>
+
+    <!-- Terracotta red roof -->
+    <linearGradient id="roofRed" x1="44" y1="42" x2="60" y2="45" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D35D3E"/>
+      <stop offset="58%" stop-color="#BC4B31"/>
+      <stop offset="62%" stop-color="#9A3A26"/>
+      <stop offset="100%" stop-color="#873020"/>
+    </linearGradient>
+
+    <!-- Print artwork clipping window -->
+    <clipPath id="artClip">
+      <rect x="13" y="13" width="86" height="94" rx="1.2"/>
+    </clipPath>
+
+    <!-- Fine horizontal woodblock overprint grain pattern -->
+    <pattern id="printLines" width="8" height="3.2" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="1.6" x2="8" y2="1.6" stroke="#144866" stroke-width="0.45" opacity="0.13"/>
+    </pattern>
+
+    <!-- Reusable windmill sail blade (spar + tapered cream linen + dark wood battens) -->
+    <g id="windmillBlade">
+      <polygon points="0.7,-4.8 3.9,-5.2 5.3,-21.4 0.7,-21.6" fill="#FBF2DA" stroke="#7A4E32" stroke-width="0.45" stroke-linejoin="round"/>
+      <line x1="0.8" y1="-9.0" x2="4.2" y2="-9.2" stroke="#6E442A" stroke-width="0.5"/>
+      <line x1="0.8" y1="-13.2" x2="4.6" y2="-13.4" stroke="#6E442A" stroke-width="0.5"/>
+      <line x1="0.8" y1="-17.4" x2="5.0" y2="-17.5" stroke="#6E442A" stroke-width="0.5"/>
+      <line x1="0" y1="0" x2="0" y2="-22.2" stroke="#53321E" stroke-width="1.55" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <!-- 1. Perforated cream stamp paper silhouette (transparent outside) -->
+  <path
+    d="M 4 4
+       L 5.8 4 A 2.2 2.2 0 0 0 10.2 4
+       L 13.8 4 A 2.2 2.2 0 0 0 18.2 4
+       L 21.8 4 A 2.2 2.2 0 0 0 26.2 4
+       L 29.8 4 A 2.2 2.2 0 0 0 34.2 4
+       L 37.8 4 A 2.2 2.2 0 0 0 42.2 4
+       L 45.8 4 A 2.2 2.2 0 0 0 50.2 4
+       L 53.8 4 A 2.2 2.2 0 0 0 58.2 4
+       L 61.8 4 A 2.2 2.2 0 0 0 66.2 4
+       L 69.8 4 A 2.2 2.2 0 0 0 74.2 4
+       L 77.8 4 A 2.2 2.2 0 0 0 82.2 4
+       L 85.8 4 A 2.2 2.2 0 0 0 90.2 4
+       L 93.8 4 A 2.2 2.2 0 0 0 98.2 4
+       L 101.8 4 A 2.2 2.2 0 0 0 106.2 4
+       L 108 4
+       L 108 5.8 A 2.2 2.2 0 0 0 108 10.2
+       L 108 13.8 A 2.2 2.2 0 0 0 108 18.2
+       L 108 21.8 A 2.2 2.2 0 0 0 108 26.2
+       L 108 29.8 A 2.2 2.2 0 0 0 108 34.2
+       L 108 37.8 A 2.2 2.2 0 0 0 108 42.2
+       L 108 45.8 A 2.2 2.2 0 0 0 108 50.2
+       L 108 53.8 A 2.2 2.2 0 0 0 108 58.2
+       L 108 61.8 A 2.2 2.2 0 0 0 108 66.2
+       L 108 69.8 A 2.2 2.2 0 0 0 108 74.2
+       L 108 77.8 A 2.2 2.2 0 0 0 108 82.2
+       L 108 85.8 A 2.2 2.2 0 0 0 108 90.2
+       L 108 93.8 A 2.2 2.2 0 0 0 108 98.2
+       L 108 101.8 A 2.2 2.2 0 0 0 108 106.2
+       L 108 109.8 A 2.2 2.2 0 0 0 108 114.2
+       L 108 117.8 A 2.2 2.2 0 0 0 108 122.2
+       L 108 125.8 A 2.2 2.2 0 0 0 108 130.2
+       L 108 132
+       L 106.2 132 A 2.2 2.2 0 0 0 101.8 132
+       L 98.2 132 A 2.2 2.2 0 0 0 93.8 132
+       L 90.2 132 A 2.2 2.2 0 0 0 85.8 132
+       L 82.2 132 A 2.2 2.2 0 0 0 77.8 132
+       L 74.2 132 A 2.2 2.2 0 0 0 69.8 132
+       L 66.2 132 A 2.2 2.2 0 0 0 61.8 132
+       L 58.2 132 A 2.2 2.2 0 0 0 53.8 132
+       L 50.2 132 A 2.2 2.2 0 0 0 45.8 132
+       L 42.2 132 A 2.2 2.2 0 0 0 37.8 132
+       L 34.2 132 A 2.2 2.2 0 0 0 29.8 132
+       L 26.2 132 A 2.2 2.2 0 0 0 21.8 132
+       L 18.2 132 A 2.2 2.2 0 0 0 13.8 132
+       L 10.2 132 A 2.2 2.2 0 0 0 5.8 132
+       L 4 132
+       L 4 130.2 A 2.2 2.2 0 0 0 4 125.8
+       L 4 122.2 A 2.2 2.2 0 0 0 4 117.8
+       L 4 114.2 A 2.2 2.2 0 0 0 4 109.8
+       L 4 106.2 A 2.2 2.2 0 0 0 4 101.8
+       L 4 98.2 A 2.2 2.2 0 0 0 4 93.8
+       L 4 90.2 A 2.2 2.2 0 0 0 4 85.8
+       L 4 82.2 A 2.2 2.2 0 0 0 4 77.8
+       L 4 74.2 A 2.2 2.2 0 0 0 4 69.8
+       L 4 66.2 A 2.2 2.2 0 0 0 4 61.8
+       L 4 58.2 A 2.2 2.2 0 0 0 4 53.8
+       L 4 50.2 A 2.2 2.2 0 0 0 4 45.8
+       L 4 42.2 A 2.2 2.2 0 0 0 4 37.8
+       L 4 34.2 A 2.2 2.2 0 0 0 4 29.8
+       L 4 26.2 A 2.2 2.2 0 0 0 4 21.8
+       L 4 18.2 A 2.2 2.2 0 0 0 4 13.8
+       L 4 10.2 A 2.2 2.2 0 0 0 4 5.8
+       Z"
+    fill="url(#paperBg)"
+    stroke="#D4C3A3"
+    stroke-width="0.75"
+    stroke-linejoin="round"/>
+
+  <!-- Subtle decorative outer registration frame -->
+  <rect x="10.2" y="10.2" width="91.6" height="115.6" rx="1.6" stroke="#2D6E88" stroke-width="0.55" opacity="0.42"/>
+
+  <!-- 2. Main Japanese travel woodblock print scene -->
+  <g clip-path="url(#artClip)">
+    <!-- Azure & turquoise sky base -->
+    <rect x="13" y="13" width="86" height="94" fill="url(#skyGrad)"/>
+
+    <!-- Overprint woodblock horizontal sky hatching -->
+    <rect x="13" y="13" width="86" height="44" fill="url(#printLines)"/>
+
+    <!-- Flowing sunlit clouds (back layer, cool teal-blue tint) -->
+    <path d="M 10 56 C 18 49, 27 49, 34 53 C 40 46, 51 47, 56 54 C 63 49, 73 48, 81 53 C 88 48, 95 49, 102 54 L 102 78 L 10 78 Z"
+          fill="#8ACADB" opacity="0.72"/>
+
+    <!-- Flowing sunlit clouds (main crisp cream billows) -->
+    <path d="M 11 63
+             C 16 55, 25 54, 31 59
+             C 36 53, 45 54, 49 60
+             C 56 58, 63 59, 68 63
+             C 73 55, 84 54, 91 59
+             C 95 57, 99 58, 102 61
+             L 102 82 L 11 82 Z"
+          fill="url(#cloudShade)"/>
+
+    <!-- High wispy streaming cloud ribbons -->
+    <path d="M 16 33 C 23 30.5, 31 31.5, 39 30.5 C 33 33.2, 24 33.8, 16 33 Z" fill="#F9F3E4" opacity="0.78"/>
+    <path d="M 60 40 C 68 37.8, 77 38.6, 86 37.4 C 80 40.4, 70 40.9, 60 40 Z" fill="#F9F3E4" opacity="0.72"/>
+
+    <!-- Two distant soaring birds in upper-left sky -->
+    <path d="M 21.5 26.8 Q 24.4 24.0 26.6 26.6 Q 29.0 24.4 31.6 26.3 Q 28.8 25.6 26.6 27.6 Q 24.4 25.3 21.5 26.8 Z" fill="#17445E"/>
+    <path d="M 29.6 34.4 Q 31.7 32.5 33.3 34.2 Q 35.1 32.7 37.0 34.0 Q 34.9 33.6 33.3 35.0 Q 31.7 33.4 29.6 34.4 Z" fill="#17445E"/>
+
+    <!-- Subtle decorative wind-breeze overprint lines across mid sky -->
+    <path d="M 15 47.5 Q 27 45.2 38 47.0" stroke="#FBF5E6" stroke-width="0.6" stroke-linecap="round" opacity="0.65"/>
+    <path d="M 68 49.5 Q 81 47.5 95 49.0" stroke="#FBF5E6" stroke-width="0.6" stroke-linecap="round" opacity="0.6"/>
+    <path d="M 18 67.5 Q 32 65.5 44 67.2" stroke="#2D7893" stroke-width="0.55" stroke-linecap="round" opacity="0.38"/>
+
+    <!-- Distant turquoise-teal island crest behind windmill -->
+    <path d="M 12 79 C 26 73, 42 71.5, 56 72.5 C 72 73.5, 86 76.5, 100 81 L 100 108 L 12 108 Z" fill="url(#tealHill)"/>
+
+    <!-- Midground sweeping warm golden wheat field -->
+    <path d="M 12 84 C 24 81, 36 80.5, 49 82 C 63 83.5, 79 77.5, 100 79.5 L 100 108 L 12 108 Z" fill="url(#wheatGrad)"/>
+
+    <!-- Sunlit wheat ridge highlight band -->
+    <path d="M 55 83.2 C 70 80.5, 84 79.2, 100 81.2 L 100 86.2 C 84 84.5, 70 85.4, 55 87.2 Z" fill="#F9DF8B" opacity="0.68"/>
+
+    <!-- Woodblock wheat stalk & wind-ripple overprint fine lines -->
+    <g stroke="#B87320" stroke-width="0.55" stroke-linecap="round" opacity="0.55">
+      <path d="M 17 86.5 Q 27 84.8 39 86.2"/>
+      <path d="M 63 85.5 Q 78 83.0 95 84.8"/>
+      <path d="M 60 89.5 Q 76 87.2 96 89.2"/>
+      <path d="M 66 93.8 Q 81 91.8 97 93.5"/>
+      <path d="M 20 90.2 Q 31 88.8 43 90.0"/>
+    </g>
+    <!-- Fine diagonal wheat ear ticks -->
+    <g stroke="#FFF1BE" stroke-width="0.5" stroke-linecap="round" opacity="0.7">
+      <line x1="68" y1="84.5" x2="69.4" y2="81.6"/>
+      <line x1="73" y1="84.0" x2="74.4" y2="81.0"/>
+      <line x1="78" y1="83.6" x2="79.4" y2="80.6"/>
+      <line x1="83" y1="83.5" x2="84.4" y2="80.5"/>
+      <line x1="88" y1="83.8" x2="89.4" y2="80.8"/>
+      <line x1="93" y1="84.2" x2="94.4" y2="81.2"/>
+      <line x1="25" y1="85.2" x2="26.2" y2="82.6"/>
+      <line x1="30" y1="84.8" x2="31.2" y2="82.2"/>
+      <line x1="35" y1="84.8" x2="36.2" y2="82.2"/>
+    </g>
+
+    <!-- Subtle wooden pasture fence on left hill (echoing Windmill Island) -->
+    <g stroke="#7A4C2E" stroke-width="0.7" stroke-linecap="round" opacity="0.78">
+      <line x1="20" y1="79.5" x2="20" y2="84.2"/>
+      <line x1="26" y1="79.0" x2="26" y2="83.8"/>
+      <line x1="32" y1="78.8" x2="32" y2="83.6"/>
+      <line x1="19" y1="80.6" x2="33" y2="80.0"/>
+      <line x1="19" y1="82.4" x2="33" y2="81.8"/>
+    </g>
+
+    <!-- Foreground deep sea-teal terraced slope framing bottom -->
+    <path d="M 12 91 C 28 91.5, 43 96.5, 62 98.5 C 76 100, 88 97.5, 100 96 L 100 108 L 12 108 Z" fill="url(#fgSlope)"/>
+
+    <!-- Foreground cream stepping stones curving down from windmill door -->
+    <g fill="#F4E7C5" stroke="#236877" stroke-width="0.35">
+      <ellipse cx="52.0" cy="87.2" rx="3.1" ry="1.15"/>
+      <ellipse cx="50.4" cy="90.6" rx="3.5" ry="1.3"/>
+      <ellipse cx="47.2" cy="94.6" rx="4.0" ry="1.45"/>
+      <ellipse cx="42.4" cy="99.2" rx="4.6" ry="1.65"/>
+      <ellipse cx="36.5" cy="104.2" rx="5.2" ry="1.85"/>
+    </g>
+
+    <!-- Foreground woodblock contour fine lines on teal slope -->
+    <path d="M 14 96.2 Q 25 97.4 36 100.5" stroke="#8AD0CB" stroke-width="0.55" stroke-linecap="round" opacity="0.52"/>
+    <path d="M 55 102.2 Q 74 103.2 96 100.2" stroke="#8AD0CB" stroke-width="0.55" stroke-linecap="round" opacity="0.5"/>
+    <path d="M 62 105.2 Q 79 105.6 97 103.5" stroke="#144A5C" stroke-width="0.55" stroke-linecap="round" opacity="0.45"/>
+
+    <!-- Tiny coastal blue/cream wildflower dots on foreground hill -->
+    <circle cx="22" cy="95.2" r="0.85" fill="#FBF2DA"/>
+    <circle cx="26.5" cy="97.0" r="0.8" fill="#F6D574"/>
+    <circle cx="76" cy="100.8" r="0.85" fill="#FBF2DA"/>
+    <circle cx="82.5" cy="99.5" r="0.8" fill="#F6D574"/>
+
+    <!-- 3. White Windmill Tower (red conical roof, slate eaves & door, dark wood 4 sails) -->
+    <!-- Ground contact shadow beneath tower -->
+    <ellipse cx="53.5" cy="84.8" rx="9.5" ry="2.2" fill="#1C5A68" opacity="0.32"/>
+
+    <!-- Stone foundation base -->
+    <path d="M 44.0 82.0 L 60.0 82.0 L 60.6 84.5 C 56.0 85.7, 48.0 85.7, 43.4 84.5 Z" fill="#B59F85" stroke="#5D4C3C" stroke-width="0.4"/>
+
+    <!-- Tapered whitewashed tower shaft -->
+    <path d="M 46.8 48.5 L 57.2 48.5 L 60.0 82.2 C 55.6 83.2, 48.4 83.2, 44.0 82.2 Z" fill="url(#towerWall)" stroke="#446277" stroke-width="0.5" stroke-linejoin="round"/>
+
+    <!-- Slate-blue eaves collar under roof -->
+    <path d="M 45.6 46.8 L 58.4 46.8 L 57.8 49.0 L 46.2 49.0 Z" fill="#3B5B78"/>
+
+    <!-- Terracotta-red conical roof -->
+    <path d="M 52.0 36.2 L 59.4 47.0 L 44.6 47.0 Z" fill="url(#roofRed)" stroke="#6E281A" stroke-width="0.5" stroke-linejoin="round"/>
+    <!-- Crisp sunlit roof highlight edge -->
+    <line x1="51.8" y1="37.2" x2="46.2" y2="46.2" stroke="#F09A76" stroke-width="0.55" opacity="0.72"/>
+
+    <!-- Tower upper slate-blue windows -->
+    <rect x="50.7" y="59.0" width="2.6" height="4.0" rx="0.4" fill="#345672"/>
+    <rect x="50.7" y="65.8" width="2.6" height="4.0" rx="0.4" fill="#345672"/>
+
+    <!-- Tower slate-blue door with warm gold handle -->
+    <path d="M 49.2 83.1 L 49.2 73.6 C 49.2 72.7, 54.8 72.7, 54.8 73.6 L 54.8 83.1 Z" fill="#325570"/>
+    <circle cx="53.6" cy="78.2" r="0.65" fill="#F6CA5E"/>
+
+    <!-- Four dark-wood sails with cream linen canvas (canted cleanly in sea breeze) -->
+    <g transform="translate(52, 50.8) rotate(-22)">
+      <use href="#windmillBlade" xlink:href="#windmillBlade" transform="rotate(0)"/>
+      <use href="#windmillBlade" xlink:href="#windmillBlade" transform="rotate(90)"/>
+      <use href="#windmillBlade" xlink:href="#windmillBlade" transform="rotate(180)"/>
+      <use href="#windmillBlade" xlink:href="#windmillBlade" transform="rotate(270)"/>
+      <!-- Dark-wood hub -->
+      <circle cx="0" cy="0" r="2.65" fill="#5D3722" stroke="#3B2113" stroke-width="0.55"/>
+      <circle cx="0" cy="0" r="0.85" fill="#F2D49B"/>
+    </g>
+
+    <!-- 4. Top-right stamp denomination "5" -->
+    <g>
+      <text x="93.5" y="27.2" text-anchor="end"
+            font-family="'Georgia', 'Times New Roman', 'Songti SC', serif"
+            font-size="16" font-weight="700" fill="#FAF3E2" letter-spacing="0.2">5</text>
+      <line x1="84.5" y1="32.4" x2="94.0" y2="32.4" stroke="#FAF3E2" stroke-width="0.7" opacity="0.85"/>
+    </g>
+
+    <!-- Crisp inner hairline ink border around the woodblock print -->
+    <rect x="13.35" y="13.35" width="85.3" height="93.3" rx="0.9" stroke="#184D6B" stroke-width="0.7" opacity="0.78"/>
+  </g>
+
+  <!-- 5. Stamp footer caption: "远风" with delicate woodblock ornaments -->
+  <g>
+    <line x1="15.5" y1="116.5" x2="34.5" y2="116.5" stroke="#2D6D86" stroke-width="0.65" opacity="0.7"/>
+    <circle cx="37.2" cy="116.5" r="0.9" fill="#C45338"/>
+    <text x="48.5" y="120.4" text-anchor="middle"
+          font-family="'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Hiragino Mincho ProN', serif"
+          font-size="11.2" font-weight="700" fill="#1C4E6B">远</text>
+    <text x="63.5" y="120.4" text-anchor="middle"
+          font-family="'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Hiragino Mincho ProN', serif"
+          font-size="11.2" font-weight="700" fill="#1C4E6B">风</text>
+    <circle cx="74.8" cy="116.5" r="0.9" fill="#C45338"/>
+    <line x1="77.5" y1="116.5" x2="96.5" y2="116.5" stroke="#2D6D86" stroke-width="0.65" opacity="0.7"/>
+  </g>
+</svg>
